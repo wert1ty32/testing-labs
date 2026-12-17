@@ -1,0 +1,2 @@
+﻿Label,Samples,Average (ms),Median (ms),90% Line (ms),95% Line (ms),99% Line (ms),Min (ms),Max (ms),Error %,Throughput (per min),Received KB/sec,Sent KB/sec
+03 - GET Amazon homepage,6,866,936,943,999,999,670,999,0,2.0,6.33,0.0
